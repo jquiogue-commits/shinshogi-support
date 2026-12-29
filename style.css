@@ -431,11 +431,12 @@
   @media (prefers-reduced-motion: no-preference) {
     :root { transition: --deep .6s, --paper .6s, --card .6s, --wood .6s, --edge .6s, --fill .6s; }
     .slab img { animation: settle .5s ease-out; }
-    /* The ladder builds itself as it scrolls into view. */
+    /* The ladder builds from the lowest rank up as it scrolls into view. */
     @supports (animation-timeline: view()) {
+      .ladder { view-timeline: --ladder; }
       .ladder li {
-        animation: climb linear both; animation-timeline: view();
-        animation-range: entry 0% entry calc(45% + var(--i) * 5%);
+        animation: climb linear both; animation-timeline: --ladder;
+        animation-range: entry calc(var(--i) * 8%) entry calc(20% + var(--i) * 8%);
       }
     }
   }
