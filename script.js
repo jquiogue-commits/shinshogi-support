@@ -1,60 +1,27 @@
-// ShinShogi marketing site — carousel, mobile nav.
-(function () {
-  "use strict";
+// The pages work without this. It adds arrows to the gallery and closes the menu after a tap.
 
-  /* ---------- Mobile nav ---------- */
-  var navToggle = document.getElementById("navToggle");
-  var mainNav = document.querySelector("nav.main-nav");
-  if (navToggle && mainNav) {
-    navToggle.addEventListener("click", function () {
-      mainNav.classList.toggle("open");
-    });
-    document.querySelectorAll("nav.main-nav a").forEach(function (a) {
-      a.addEventListener("click", function () { mainNav.classList.remove("open"); });
-    });
-  }
+const menu = document.getElementById("menu");
+menu?.addEventListener("click", (event) => {
+  if (event.target.closest("a") && menu.matches(":popover-open")) menu.hidePopover();
+});
 
-  /* ---------- Screenshot carousel ---------- */
-  var shots = [
-    { src: "assets/screenshots/menu.png", caption: "Home" },
-    { src: "assets/screenshots/dark.png", caption: "Dark Theme" },
-    { src: "assets/screenshots/minishogi.png", caption: "Minishogi (5×5)" },
-    { src: "assets/screenshots/coach.png", caption: "Coach Mode" },
-    { src: "assets/screenshots/rivals.png", caption: "Named AI Rivals" },
-    { src: "assets/screenshots/analysis.png", caption: "Game Analysis" },
-    { src: "assets/screenshots/explorer.png", caption: "Opening Explorer" },
-    { src: "assets/screenshots/drills.png", caption: "Drills" },
-    { src: "assets/screenshots/study.png", caption: "Model Games" },
-    { src: "assets/screenshots/learn.png", caption: "Learn" },
-  ];
-
-  var img = document.getElementById("showcaseImg");
-  var caption = document.getElementById("showcaseCaption");
-  var dotsWrap = document.getElementById("showcaseDots");
-  var prevBtn = document.getElementById("prevBtn");
-  var nextBtn = document.getElementById("nextBtn");
-  var index = 0;
-
-  if (img && caption && dotsWrap && prevBtn && nextBtn) {
-    shots.forEach(function (_, i) {
-      var dot = document.createElement("button");
-      dot.setAttribute("aria-label", "Go to screenshot " + (i + 1));
-      dot.addEventListener("click", function () { show(i); });
-      dotsWrap.appendChild(dot);
-    });
-
-    function show(i) {
-      index = (i + shots.length) % shots.length;
-      img.src = shots[index].src;
-      img.alt = "ShinShogi screenshot: " + shots[index].caption;
-      caption.textContent = shots[index].caption;
-      Array.prototype.forEach.call(dotsWrap.children, function (dot, di) {
-        dot.classList.toggle("active", di === index);
-      });
-    }
-
-    prevBtn.addEventListener("click", function () { show(index - 1); });
-    nextBtn.addEventListener("click", function () { show(index + 1); });
-    show(0);
-  }
-})();
+const gallery = document.querySelector(".gallery");
+const arrows = document.querySelector(".arrows");
+if (gallery && arrows) {
+  const [back, on] = arrows.querySelectorAll("button");
+  const update = () => {
+    const end = gallery.scrollWidth - gallery.clientWidth;
+    back.disabled = gallery.scrollLeft < 8;
+    on.disabled = gallery.scrollLeft > end - 8;
+    arrows.hidden = end < 8;
+  };
+  arrows.addEventListener("click", (event) => {
+    const button = event.target.closest("button");
+    if (!button) return;
+    const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    gallery.scrollBy({ left: button.dataset.step * gallery.clientWidth * 0.7, behavior: still ? "auto" : "smooth" });
+  });
+  gallery.addEventListener("scroll", update, { passive: true });
+  addEventListener("resize", update);
+  update();
+}

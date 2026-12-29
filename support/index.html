@@ -3,129 +3,95 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ShinShogi — Support</title>
-<meta name="description" content="Support, FAQ, and privacy policy for ShinShogi: Japanese Chess for iPhone and iPad.">
-<link rel="icon" href="../assets/icon-32.png">
+<title>ShinShogi support and privacy</title>
+<meta name="description" content="Help with ShinShogi, answers to common questions, and the privacy policy.">
 <link rel="canonical" href="https://shinshogi.app/support/">
-<style>
-  :root {
-    --bg: #2e211a;
-    --bg2: #3a2a20;
-    --card: #f3ead2;
-    --card-text: #2b1f16;
-    --accent: #b8432f;
-    --muted: #b3a28f;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background: linear-gradient(175deg, var(--bg) 0%, var(--bg2) 100%);
-    color: #f0e8d8;
-    min-height: 100vh;
-    line-height: 1.6;
-  }
-  .wrap { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
-  .back-link { display: inline-block; color: #cbb9a4; text-decoration: none; font-size: .9rem; margin-bottom: 24px; }
-  .back-link:hover { color: #f0e8d8; }
-  header { text-align: center; margin-bottom: 40px; }
-  .koma {
-    display: inline-block;
-    font-size: 56px;
-    background: var(--card);
-    color: var(--card-text);
-    padding: 18px 22px 10px;
-    clip-path: polygon(50% 0%, 88% 22%, 100% 100%, 0% 100%, 12% 22%);
-    margin-bottom: 16px;
-  }
-  h1 { font-size: 2rem; letter-spacing: 0.02em; }
-  h1 .jp { display: block; font-size: 2.6rem; font-weight: 700; margin-bottom: 4px; }
-  header p { color: #cbb9a4; margin-top: 8px; }
-  .card {
-    background: var(--card);
-    color: var(--card-text);
-    border-radius: 14px;
-    padding: 24px 28px;
-    margin-bottom: 20px;
-  }
-  .card h2 { color: var(--accent); font-size: 1.15rem; margin-bottom: 10px; }
-  .card p + p, .card details + details { margin-top: 10px; }
-  .card a { color: var(--accent); font-weight: 600; text-decoration: none; }
-  .card a:hover { text-decoration: underline; }
-  details summary { cursor: pointer; font-weight: 600; }
-  details p { margin-top: 6px; color: #4a3c30; }
-  footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 36px; }
-  .btn {
-    display: inline-block;
-    background: var(--accent);
-    color: #fff !important;
-    padding: 10px 22px;
-    border-radius: 10px;
-    margin-top: 8px;
-  }
-</style>
+<link rel="icon" href="../assets/icon-32.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<meta name="theme-color" content="#261b14">
+<meta name="apple-itunes-app" content="app-id=6783212236">
+<meta property="og:title" content="ShinShogi support and privacy">
+<meta property="og:description" content="Help with ShinShogi, answers to common questions, and the privacy policy.">
+<meta property="og:image" content="https://shinshogi.app/assets/share-image.jpg">
+<meta property="og:image:alt" content="新将棋, ShinShogi, beside a shogi board set with carved wooden pieces">
+<meta property="og:url" content="https://shinshogi.app/support/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../assets/fonts/YujiBoku-Trimmed.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<div class="wrap">
+<a class="skip" href="#main">Skip to the page</a>
 
-  <a class="back-link" href="../">&larr; Back to ShinShogi</a>
-
-  <header>
-    <div class="koma">王</div>
-    <h1><span class="jp">新将棋</span>ShinShogi: Japanese Chess</h1>
-    <p>Coach, study &amp; play shogi — on iPhone and iPad.</p>
-  </header>
-
-  <div class="card">
-    <h2>Support</h2>
-    <p>Questions, bug reports, or feature ideas? Email us and we'll get back to you as soon as we can.</p>
-    <p><a class="btn" href="mailto:jquiogue.apps.support@gmail.com?subject=ShinShogi%20Support">Contact Support</a></p>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/icon-180.png" width="32" height="32" alt=""><span>ShinShogi</span></a>
+    <nav class="menu" id="menu" popover aria-label="Main">
+      <a href="../#learn">Learn</a>
+      <a href="../#ladder">Dan Ladder</a>
+      <a href="../#pro">Pro</a>
+      <a href="../support/">Support</a>
+    </nav>
+    <a class="get" href="https://apps.apple.com/app/id6783212236">Get the app</a>
+    <button class="menu-button" popovertarget="menu" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
   </div>
+</header>
 
-  <div class="card">
-    <h2>FAQ</h2>
-    <details>
-      <summary>How do I play online?</summary>
-      <p>Online matches use Apple's Game Center. Sign in to Game Center in the iOS Settings app, then go to <strong>Play ▸ Online Match</strong> and choose <strong>Find Match</strong>. Matches are turn-based — you'll be notified when it's your move.</p>
-    </details>
-    <details>
-      <summary>What does Coach mode do?</summary>
-      <p>Turn it on in Settings and ShinShogi warns you when a move looks like a blunder, with a one-tap takeback. After any game, <strong>Analyze</strong> finds your blunders and missed mates — and turns each missed mate into a puzzle you can solve.</p>
-    </details>
-    <details>
-      <summary>Can I import or export games?</summary>
-      <p>Yes. Share any game as KIF (the standard Japanese game-record format) or plain text from the share button in a game. Import a .kif file from Learn ▸ Model Games ▸ Import. Positions can also be shared via standard SFEN notation.</p>
-    </details>
-    <details>
-      <summary>What is spaced-repetition review?</summary>
-      <p>Tsume (mate) puzzles you miss are scheduled to come back soon; ones you solve get spaced further out — like flashcards. Find your due puzzles under Learn ▸ Review.</p>
-    </details>
-    <details>
-      <summary>What is Minishogi?</summary>
-      <p>A 5×5 variant with one pawn per side, no knights or lances, and a single-rank promotion zone — fast, sharp games. Find it under Play ▸ Minishogi.</p>
-    </details>
-    <details>
-      <summary>What does ShinShogi Pro include?</summary>
-      <p>A one-time unlock that adds Minishogi, the Walnut and Slate board themes, and the full mate-in-3 / mate-in-5 tactics and endgame-drill library. Use <strong>Restore Purchases</strong> in Settings if you reinstall.</p>
-    </details>
-    <details>
-      <summary>Does the app need an account or internet?</summary>
-      <p>No account, ever. Everything except online matches works fully offline. Online play signs in through Game Center, handled by Apple. Syncing progress between your devices through iCloud needs a connection too.</p>
-    </details>
+<main id="main" class="wrap">
+  <div class="page">
+    <h1>Support</h1>
+    <p class="lede">Found a bug, stuck on something, or have an idea? Write to us, and we’ll reply as soon as we can.</p>
+    <a class="button" href="mailto:jquiogue.apps.support@gmail.com?subject=ShinShogi%20Support">Email support</a>
+
+    <h2 id="faq">Common questions</h2>
+    <div class="questions">
+      <details><summary>How do I play online?</summary>
+        <p>Online matches use Apple’s Game Center. Sign in to Game Center in the Settings app on your device, then go to <strong>Play ▸ Online Match</strong> and choose <strong>Find Match</strong>. Matches are turn-based, and you’ll be told when it’s your move.</p></details>
+      <details><summary>What does Coach mode do?</summary>
+        <p>Turn it on in Settings and ShinShogi warns you when a move looks like a blunder, with one tap to take it back. After any game, <strong>Analyze</strong> finds your blunders and missed mates, and <strong>Review</strong> grades each move.</p></details>
+      <details><summary>What is Your Mistakes?</summary>
+        <p>Forced mates you missed or allowed in your own games, saved as puzzles. Find them under <strong>Learn ▸ Your Mistakes</strong>. They also come back in your reviews until you know them.</p></details>
+      <details><summary>How do reviews work?</summary>
+        <p>Mate puzzles you miss come back soon, and ones you solve wait longer each time, like flashcards. Find the ones that are due under <strong>Learn ▸ Review</strong>.</p></details>
+      <details><summary>How do I change the pieces and boards?</summary>
+        <p>In <strong>Settings</strong>, pick a piece set and a board. <strong>Four Seasons</strong> changes through Japan’s year, and <strong>Light &amp; Dark</strong> follows your device. You can also show one kanji on each piece, or Western letters.</p></details>
+      <details><summary>Where are my finished games?</summary>
+        <p>Under <strong>Play ▸ Game History</strong>. It keeps your last 200 finished games on this device.</p></details>
+      <details><summary>Can I import or export games?</summary>
+        <p>Yes. Share any game as KIF, the standard Japanese game record, or as plain text from the share button in a game. To import a .kif file, go to <strong>Learn ▸ Model Games</strong>. Positions can be shared in SFEN notation.</p></details>
+      <details><summary>What is Minishogi?</summary>
+        <p>A 5×5 version with one pawn a side, no knights or lances, and a single row to promote on. Games are quick and sharp. Find it under <strong>Play ▸ Minishogi</strong>. It’s part of ShinShogi Pro.</p></details>
+      <details><summary>What does ShinShogi Pro include?</summary>
+        <p>Minishogi, the Walnut and Slate boards, every mate-in-3 and mate-in-5 puzzle, all the endgame drills, and a Puzzle of the Day that gets harder through the week. You pay once. If you reinstall, use <strong>Restore Purchases</strong> in Settings.</p></details>
+      <details><summary>Does the app need an account or internet?</summary>
+        <p>It never needs a ShinShogi account. Everything works offline except online matches, which use Game Center, and syncing your progress between devices through iCloud.</p></details>
+    </div>
+
+    <h2 id="privacy">Privacy policy</h2>
+    <div class="prose">
+      <p><strong>ShinShogi collects no data.</strong> There are no accounts, no analytics, no ads, and no third-party SDKs. Your games and settings are stored on your device.</p>
+      <p>If you use iCloud, your streak, solved puzzles, saved mistakes, review schedule, Dan Ladder rank and records against the rivals sync between your devices through your own iCloud account. Apple handles that sync, and we can’t see it.</p>
+      <p>Online matches are provided by Apple’s Game Center. Your Game Center identity and match data are handled by Apple under <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>. ShinShogi does not collect, store, or transmit that information to any server of its own.</p>
+      <p>Purchases are processed by the App Store, and we never see your payment details.</p>
+    </div>
   </div>
+</main>
 
-  <div class="card" id="privacy">
-    <h2>Privacy Policy</h2>
-    <p><strong>ShinShogi collects no data.</strong> There are no accounts, no analytics, no ads, and no third-party SDKs. Your games and settings are stored on your device.</p>
-    <p>If you use iCloud, your streak, solved puzzles, review schedule, Dan Ladder rank and records against the rivals sync between your devices through your own iCloud account. Apple handles that sync, and we can't see it.</p>
-    <p>Online matches are provided by Apple's Game Center: your Game Center identity and match data are handled by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>; ShinShogi does not collect, store, or transmit that information to any server of its own.</p>
-    <p>Purchases are processed by the App Store; we never see your payment details.</p>
+<footer class="foot">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="../support/">Support</a>
+      <a href="../support/#privacy">Privacy</a>
+      <a href="mailto:jquiogue.apps.support@gmail.com">Contact</a>
+    </nav>
+    <p>Pieces and boards made from artwork by AlisAlia. Brush lettering in
+      <a href="../assets/fonts/YujiBoku-OFL.txt">Yuji Boku</a> by Kinuta Font Factory.</p>
+    <p class="fine">© 2026 ShinShogi. Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc.
+      App Store is a service mark of Apple Inc.</p>
   </div>
-
-  <footer>
-    将棋 · Master the game of generals<br>
-    © 2026 ShinShogi. All rights reserved.
-  </footer>
-
-</div>
+</footer>
+<script src="../script.js" defer></script>
 </body>
 </html>

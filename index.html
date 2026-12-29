@@ -3,261 +3,249 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ShinShogi — Coach, Study &amp; Play Japanese Chess</title>
-<meta name="description" content="ShinShogi is a complete Japanese chess (shogi) app with a real-time blunder coach, game analysis, named AI rivals, an opening explorer, spaced-repetition tactics, and a 5×5 Minishogi variant. Available now on the App Store.">
+<title>ShinShogi: learn and play Japanese chess</title>
+<meta name="description" content="Learn and play shogi, Japanese chess, on iPhone and iPad. A coach that catches blunders, puzzles made from your own mistakes, and a ladder from 10-kyu to 1-dan. Free.">
+<link rel="canonical" href="https://shinshogi.app/">
 <link rel="icon" href="assets/icon-32.png">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
-<link rel="canonical" href="https://shinshogi.app/">
-<meta property="og:title" content="ShinShogi — Coach, Study & Play Japanese Chess">
-<meta property="og:description" content="A blunder coach, named AI rivals, an opening explorer, spaced-repetition tactics, and a 5×5 Minishogi variant. Available now on the App Store.">
-<meta property="og:image" content="https://shinshogi.app/assets/share-image.png">
+<meta name="theme-color" content="#261b14">
+<meta name="apple-itunes-app" content="app-id=6783212236">
+<meta property="og:title" content="ShinShogi: learn and play Japanese chess">
+<meta property="og:description" content="Learn and play shogi, Japanese chess, on iPhone and iPad. A coach that catches blunders, puzzles made from your own mistakes, and a ladder from 10-kyu to 1-dan. Free.">
+<meta property="og:image" content="https://shinshogi.app/assets/share-image.jpg">
+<meta property="og:image:alt" content="新将棋, ShinShogi, beside a shogi board set with carved wooden pieces">
 <meta property="og:url" content="https://shinshogi.app/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/YujiBoku-Trimmed.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "MobileApplication", "name": "ShinShogi: Japanese Chess", "url": "https://shinshogi.app/",
+ "installUrl": "https://apps.apple.com/app/id6783212236", "operatingSystem": "iOS 18, iPadOS 18", "applicationCategory": "GameApplication",
+ "description": "Learn and play shogi, Japanese chess, on iPhone and iPad.", "image": "https://shinshogi.app/assets/icon-180.png",
+ "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
+</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to the page</a>
 
-<header class="site">
+<header class="bar">
   <div class="wrap">
-    <a class="brand" href="#top">
-      <svg class="koma-mini" viewBox="0 0 100 112" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M50 4 L86 34 L94 108 L6 108 L14 34 Z" fill="#f3ead2" stroke="#4a3324" stroke-width="6" stroke-linejoin="round"/>
-      </svg>
-      ShinShogi
-    </a>
-    <nav class="main-nav">
-      <a class="nav-link" href="#features">Features</a>
-      <a class="nav-link" href="#pro">Pro</a>
-      <a class="nav-link" href="#faq">FAQ</a>
-      <a class="nav-link" href="support/">Support</a>
-      <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id6783212236" target="_blank" rel="noopener">Download</a>
+    <a class="brand" href="./"><img src="assets/icon-180.png" width="32" height="32" alt=""><span>ShinShogi</span></a>
+    <nav class="menu" id="menu" popover aria-label="Main">
+      <a href="#learn">Learn</a>
+      <a href="#ladder">Dan Ladder</a>
+      <a href="#pro">Pro</a>
+      <a href="support/">Support</a>
     </nav>
-    <button class="nav-toggle" aria-label="Menu" id="navToggle">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    <a class="get" href="https://apps.apple.com/app/id6783212236">Get the app</a>
+    <button class="menu-button" popovertarget="menu" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
     </button>
   </div>
 </header>
 
-<main id="top">
+<main id="main">
 
-  <!-- HERO -->
-  <section class="hero">
+  <section class="hero" aria-labelledby="hero-title">
     <div class="wrap">
+      <p class="title brush" lang="ja" title="Shin Shogi, “new shogi”">新将棋<i aria-hidden="true">王</i></p>
       <div>
-        <p class="eyebrow">将棋 · Japanese Chess</p>
-        <h1>Play smarter. <span class="accent">Learn faster.</span> Master shogi.</h1>
-        <p class="lede">ShinShogi pairs a real Japanese-chess engine with a coach that catches your
-          blunders, an opening tree you can actually explore, and tactics that come back until
-          they stick. Free to play, no account required.</p>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="https://apps.apple.com/app/id6783212236" target="_blank" rel="noopener">Download on the App Store</a>
-          <a class="btn btn-ghost" href="#features">See what's inside</a>
-        </div>
-        <p class="fine-print">Available now on the App Store · iPhone &amp; iPad</p>
+        <h1 id="hero-title"><span>Play smarter.</span> <span>Learn faster.</span> <span>Master shogi.</span></h1>
+        <p class="lede">ShinShogi is Japanese chess with a teacher built in. It catches your blunders as you play,
+          then turns the ones that got through into puzzles.</p>
+        <a class="badge" href="https://apps.apple.com/app/id6783212236"><img src="assets/app-store-badge.svg" width="162" height="54" alt="Download on the App Store"></a>
+        <p class="note">Free for iPhone and iPad. No account needed.</p>
       </div>
-      <div class="phone-frame">
-        <div class="screen"><img src="assets/screenshots/menu.png" alt="ShinShogi home screen showing Play, Learn, and Settings"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- HIGHLIGHTS -->
-  <section class="highlights">
-    <div class="wrap">
-      <p class="eyebrow" style="display:block;text-align:center;">Why ShinShogi</p>
-      <h2 class="section-title">A teacher, not just a board</h2>
-      <p class="section-lede">Most shogi apps stop at legal moves. ShinShogi actively helps you get better, every game you play.</p>
-      <div class="card-row">
-        <div class="card">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21c-4.4 0-8-2.7-8-6.5S7.6 8 12 8s8 2.7 8 6.5S16.4 21 12 21Z"/><path d="M9 14v.01M15 14v.01"/><path d="M12 8V4M9 4h6"/></svg>
-          <h3>A coach in your pocket</h3>
-          <p>Coach mode flags likely blunders in real time with a one-tap takeback, and Game Analysis turns every finished game into puzzles made from your own mistakes.</p>
+      <div class="table">
+        <div class="slab">
+          <picture class="classic"><source type="image/avif" srcset="assets/boards/classic-720.avif 720w, assets/boards/classic-1280.avif 1280w" sizes="(max-width: 40rem) 92vw, (max-width: 68rem) 40rem, 36rem"><img src="assets/boards/classic-720.jpg" width="720" height="720" alt="A shogi game in progress on the Classic board, with carved wooden pieces" fetchpriority="high"></picture>
+          <picture class="night"><source type="image/avif" srcset="assets/boards/night-720.avif 720w, assets/boards/night-1280.avif 1280w" sizes="(max-width: 40rem) 92vw, (max-width: 68rem) 40rem, 36rem"><img src="assets/boards/night-720.jpg" width="720" height="720" alt="A shogi game in progress on the Night board, with carved wooden pieces" loading="lazy" decoding="async"></picture>
+          <picture class="sakura"><source type="image/avif" srcset="assets/boards/sakura-720.avif 720w, assets/boards/sakura-1280.avif 1280w" sizes="(max-width: 40rem) 92vw, (max-width: 68rem) 40rem, 36rem"><img src="assets/boards/sakura-720.jpg" width="720" height="720" alt="A shogi game in progress on the Sakura board, with carved wooden pieces" loading="lazy" decoding="async"></picture>
+          <picture class="bamboo"><source type="image/avif" srcset="assets/boards/bamboo-720.avif 720w, assets/boards/bamboo-1280.avif 1280w" sizes="(max-width: 40rem) 92vw, (max-width: 68rem) 40rem, 36rem"><img src="assets/boards/bamboo-720.jpg" width="720" height="720" alt="A shogi game in progress on the Bamboo board, with carved wooden pieces" loading="lazy" decoding="async"></picture>
+          <picture class="momiji"><source type="image/avif" srcset="assets/boards/momiji-720.avif 720w, assets/boards/momiji-1280.avif 1280w" sizes="(max-width: 40rem) 92vw, (max-width: 68rem) 40rem, 36rem"><img src="assets/boards/momiji-720.jpg" width="720" height="720" alt="A shogi game in progress on the Momiji board, with carved wooden pieces" loading="lazy" decoding="async"></picture>
+          <picture class="yuki"><source type="image/avif" srcset="assets/boards/yuki-720.avif 720w, assets/boards/yuki-1280.avif 1280w" sizes="(max-width: 40rem) 92vw, (max-width: 68rem) 40rem, 36rem"><img src="assets/boards/yuki-720.jpg" width="720" height="720" alt="A shogi game in progress on the Yuki board, with carved wooden pieces" loading="lazy" decoding="async"></picture>
         </div>
-        <div class="card">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M6 18l2-2M16 8l2-2"/></svg>
-          <h3>Named AI rivals</h3>
-          <p>An aggressive ranging-rook attacker, a defensive castle-builder, and more — each with its own personality, from gentle beginner to master.</p>
-        </div>
-        <div class="card">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
-          <h3>Minishogi, when you want fast</h3>
-          <p>A 5×5 variant with no knights or lances and a single-rank promotion zone — sharp, complete games in a fraction of the time.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PRO CALLOUT -->
-  <section id="pro" style="background:var(--cream);padding-top:0;">
-    <div class="wrap">
-      <div class="pro-band">
-        <svg class="crown" viewBox="0 0 24 24" fill="currentColor"><path d="M3 8l4 3 5-6 5 6 4-3-2 11H5L3 8Z"/></svg>
-        <div>
-          <h3>ShinShogi Pro — pay once, unlock forever</h3>
-          <p>A single one-time purchase, not a subscription. No recurring charges, ever.</p>
-          <div class="pro-list">
-            <span>✓ Minishogi (5×5)</span>
-            <span>✓ Walnut &amp; Slate board themes</span>
-            <span>✓ Full mate-in-3 / mate-in-5 tactics</span>
-            <span>✓ Endgame drills</span>
+        <fieldset class="boards">
+          <legend>Try a board</legend>
+          <div>
+            <label style="--stain:#dbb06b"><input type="radio" name="board" id="board-classic" checked>Classic <small>honey wood</small></label>
+            <label style="--stain:#6b5442"><input type="radio" name="board" id="board-night">Night <small>smoked oak</small></label>
+            <label style="--stain:#e3a9b5"><input type="radio" name="board" id="board-sakura">Sakura <small>spring</small></label>
+            <label style="--stain:#a8bd7c"><input type="radio" name="board" id="board-bamboo">Bamboo <small>summer</small></label>
+            <label style="--stain:#bf7446"><input type="radio" name="board" id="board-momiji">Momiji <small>autumn</small></label>
+            <label style="--stain:#b4c8dc"><input type="radio" name="board" id="board-yuki">Yuki <small>winter</small></label>
           </div>
+        </fieldset>
+      </div>
+    </div>
+  </section>
+
+  <section id="learn" aria-labelledby="learn-title">
+    <div class="wrap">
+      <div class="opening">
+        <p class="mark"><b class="brush" lang="ja">学</b><small>manabu, to learn</small></p>
+        <h2 id="learn-title">Your mistakes teach you</h2>
+        <p class="lede">The games you lose are the ones worth keeping. ShinShogi follows each mistake until you stop making it.</p>
+      </div>
+      <div class="lesson">
+        <ol class="steps">
+          <li><small>During the game</small><h3>The coach speaks up</h3>
+            <p>Turn on Coach mode and it warns you when a move looks like a blunder. One tap takes it back.</p></li>
+          <li><small>After the game</small><h3>Every move gets a grade</h3>
+            <p>Step through the game, jump to your next mistake, and ask for a better move at any point.</p></li>
+          <li><small>Next time you practice</small><h3>Missed mates become puzzles</h3>
+            <p>A forced mate you missed, or allowed, is saved to Your Mistakes for you to solve.</p></li>
+          <li><small>Until it sticks</small><h3>The hard ones come back</h3>
+            <p>Puzzles you miss return soon. Puzzles you solve wait longer each time.</p></li>
+        </ol>
+        <div class="pair">
+          <figure><picture><source type="image/avif" srcset="assets/screens/coach-420.avif 420w, assets/screens/coach-840.avif 840w" sizes="(max-width: 52rem) 45vw, 17rem"><img src="assets/screens/coach-420.jpg" width="420" height="913" alt="A game on the Classic board. The coach warns of a possible blunder and offers to take it back" loading="lazy" decoding="async"></picture><figcaption>A blunder caught in time.</figcaption></figure>
+          <figure><picture><source type="image/avif" srcset="assets/screens/review-420.avif 420w, assets/screens/review-840.avif 840w" sizes="(max-width: 52rem) 45vw, 17rem"><img src="assets/screens/review-420.jpg" width="420" height="913" alt="Reviewing move 52 of 64 on the Night board. It is graded a blunder and marked as the turning point" loading="lazy" decoding="async"></picture><figcaption>The move that decided the game.</figcaption></figure>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SHOWCASE -->
-  <section class="showcase">
+  <section id="ladder" class="climb" aria-labelledby="ladder-title">
     <div class="wrap">
-      <h2 class="section-title">A closer look</h2>
-      <p class="section-lede">Ten real screens from the app — swipe through to see it in action.</p>
-      <div class="showcase-stage">
-        <button class="carousel-btn" id="prevBtn" aria-label="Previous screenshot">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
-        </button>
-        <div class="showcase-frame">
-          <div class="screen"><img id="showcaseImg" src="assets/screenshots/menu.png" alt="ShinShogi screenshot"></div>
-        </div>
-        <button class="carousel-btn" id="nextBtn" aria-label="Next screenshot">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
-        </button>
+      <div class="opening">
+        <p class="mark"><b class="brush" lang="ja">段</b><small>dan, a rank</small></p>
+        <h2 id="ladder-title">Climb from 10‑kyu to 1‑dan</h2>
+        <p class="lede">Shogi is taught by handicap: the stronger player gives up pieces, and takes them back as you improve. Win two games in a row to earn a rank. Losing never costs you one.</p>
       </div>
-      <p class="showcase-caption" id="showcaseCaption">Home</p>
-      <div class="showcase-dots" id="showcaseDots"></div>
+      <ol class="ladder" aria-label="The eleven ranks, the handicap you get, and who you play">
+        <li style="--i:0"><b class="brush" lang="ja" title="10 kyu">10級</b><strong>Six pieces</strong> <span>vs Nova</span></li>
+        <li style="--i:1"><b class="brush" lang="ja" title="9 kyu">9級</b><strong>Six pieces</strong> <span>vs Kaede</span></li>
+        <li style="--i:2"><b class="brush" lang="ja" title="8 kyu">8級</b><strong>Four pieces</strong> <span>vs Kaede</span></li>
+        <li style="--i:3"><b class="brush" lang="ja" title="7 kyu">7級</b><strong>Two pieces</strong> <span>vs Kaede</span></li>
+        <li style="--i:4"><b class="brush" lang="ja" title="6 kyu">6級</b><strong>Two pieces</strong> <span>vs Ren</span></li>
+        <li style="--i:5"><b class="brush" lang="ja" title="5 kyu">5級</b><strong>Rook and lance</strong> <span>vs Anna</span></li>
+        <li style="--i:6"><b class="brush" lang="ja" title="4 kyu">4級</b><strong>Rook</strong> <span>vs Ren</span></li>
+        <li style="--i:7"><b class="brush" lang="ja" title="3 kyu">3級</b><strong>Bishop</strong> <span>vs Anna</span></li>
+        <li style="--i:8"><b class="brush" lang="ja" title="2 kyu">2級</b><strong>Lance</strong> <span>vs Taro</span></li>
+        <li style="--i:9"><b class="brush" lang="ja" title="1 kyu">1級</b><strong>Even game</strong> <span>vs Taro</span></li>
+        <li style="--i:10"><b class="brush" lang="ja" title="1 dan">初段</b><strong>Even game</strong> <span>vs Mei</span></li>
+      </ol>
+      <ul class="rivals" aria-label="The six rivals">
+        <li><h3>Nova the Novice</h3><p>Just learning. Makes friendly mistakes.</p></li>
+        <li><h3>Casual Kaede</h3><p>A relaxed, all-round club player.</p></li>
+        <li><h3>Ranging Rook Ren</h3><p>Swings the rook and storms your camp.</p></li>
+        <li><h3>Anaguma Anna</h3><p>Burrows into a fortress and defends.</p></li>
+        <li><h3>Tactician Taro</h3><p>Sharp and attacking. Punishes loose play.</p></li>
+        <li><h3>Master Mei</h3><p>Plays the strongest move, every time.</p></li>
+      </ul>
     </div>
   </section>
 
-  <!-- FEATURES -->
-  <section id="features">
+  <section aria-labelledby="screens-title">
+    <div class="wrap gallery-head">
+      <div class="opening">
+        <p class="mark"><b class="brush" lang="ja">盤</b><small>ban, the board</small></p>
+        <h2 id="screens-title">Look around</h2>
+        <p class="lede">Straight from the app, on an iPhone.</p>
+      </div>
+      <div class="arrows" hidden>
+        <button type="button" data-step="-1" aria-label="Earlier screens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" data-step="1" aria-label="More screens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <ul class="gallery" tabindex="0" role="group" aria-labelledby="screens-title">
+      <li><figure><picture><source type="image/avif" srcset="assets/screens/menu-420.avif 420w, assets/screens/menu-840.avif 840w" sizes="(max-width: 24rem) 72vw, 17.5rem"><img src="assets/screens/menu-420.jpg" width="420" height="913" alt="The home screen: 新将棋 in brush lettering above Play, Learn and Settings" loading="lazy" decoding="async"></picture><figcaption><strong>Home</strong>Play, learn, or pick up your last game.</figcaption></figure></li>
+      <li><figure><picture><source type="image/avif" srcset="assets/screens/ladder-420.avif 420w, assets/screens/ladder-840.avif 840w" sizes="(max-width: 24rem) 72vw, 17.5rem"><img src="assets/screens/ladder-420.jpg" width="420" height="913" alt="The Dan Ladder, with four ranks earned and the next game ready to play" loading="lazy" decoding="async"></picture><figcaption><strong>The Dan Ladder</strong>Your rank, and the next rung up.</figcaption></figure></li>
+      <li><figure><picture><source type="image/avif" srcset="assets/screens/boards-420.avif 420w, assets/screens/boards-840.avif 840w" sizes="(max-width: 24rem) 72vw, 17.5rem"><img src="assets/screens/boards-420.jpg" width="420" height="913" alt="The board picker, listing Light and Dark, Four Seasons, and each wooden board" loading="lazy" decoding="async"></picture><figcaption><strong>Boards</strong>Wooden boards, seasonal ones, or one that follows the year.</figcaption></figure></li>
+      <li><figure><picture><source type="image/avif" srcset="assets/screens/rivals-420.avif 420w, assets/screens/rivals-840.avif 840w" sizes="(max-width: 24rem) 72vw, 17.5rem"><img src="assets/screens/rivals-420.jpg" width="420" height="913" alt="The six computer opponents, with their styles and strength" loading="lazy" decoding="async"></picture><figcaption><strong>Rivals</strong>Six opponents, each with a style.</figcaption></figure></li>
+      <li><figure><picture><source type="image/avif" srcset="assets/screens/analysis-420.avif 420w, assets/screens/analysis-840.avif 840w" sizes="(max-width: 24rem) 72vw, 17.5rem"><img src="assets/screens/analysis-420.jpg" width="420" height="913" alt="Game Analysis: accuracy for each side, a count of good and bad moves, and an evaluation graph" loading="lazy" decoding="async"></picture><figcaption><strong>Game Analysis</strong>Accuracy, grades and the turning point.</figcaption></figure></li>
+      <li><figure><picture><source type="image/avif" srcset="assets/screens/minishogi-420.avif 420w, assets/screens/minishogi-840.avif 840w" sizes="(max-width: 24rem) 72vw, 17.5rem"><img src="assets/screens/minishogi-420.jpg" width="420" height="913" alt="A Minishogi game on the pink Sakura board" loading="lazy" decoding="async"></picture><figcaption><strong>Minishogi</strong>The whole game on a 5×5 board.</figcaption></figure></li>
+      <li><figure><picture><source type="image/avif" srcset="assets/screens/explorer-420.avif 420w, assets/screens/explorer-840.avif 840w" sizes="(max-width: 24rem) 72vw, 17.5rem"><img src="assets/screens/explorer-420.jpg" width="420" height="913" alt="The Opening Explorer on the Momiji board, with four ways to continue" loading="lazy" decoding="async"></picture><figcaption><strong>Opening Explorer</strong>See where each line leads.</figcaption></figure></li>
+      <li><figure><picture><source type="image/avif" srcset="assets/screens/learn-420.avif 420w, assets/screens/learn-840.avif 840w" sizes="(max-width: 24rem) 72vw, 17.5rem"><img src="assets/screens/learn-420.jpg" width="420" height="913" alt="The Learn screen, listing rules, openings, castles, tactics, drills and more" loading="lazy" decoding="async"></picture><figcaption><strong>Learn</strong>Rules, castles, tactics and model games.</figcaption></figure></li>
+    </ul>
+  </section>
+
+  <section class="climb" aria-labelledby="more-title">
     <div class="wrap">
-      <h2 class="section-title">Everything you need to improve</h2>
-      <p class="section-lede">Built for players who want to actually get better, not just move pieces.</p>
-      <div class="feature-grid">
-        <div class="feature">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="3"/></svg>
-          <h4>Coach Mode</h4>
-          <p>Real-time blunder warnings with a one-tap takeback.</p>
-        </div>
-        <div class="feature">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19V9M12 19V5M20 19v-7"/></svg>
-          <h4>Game Analysis</h4>
-          <p>Finds your blunders and missed mates — and turns them into puzzles.</p>
-        </div>
-        <div class="feature">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6" cy="6" r="2.4"/><circle cx="18" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><path d="M8 7l6 8M18 8.4V15.6"/></svg>
-          <h4>Opening Explorer</h4>
-          <p>Walk a branching tree of openings and see exactly where each line leads.</p>
-        </div>
-        <div class="feature">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12a9 9 0 0 1 15.3-6.4L21 8M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.3 6.4L3 16M3 21v-5h5"/></svg>
-          <h4>Spaced-Repetition Review</h4>
-          <p>Tsume you get wrong resurface, Anki-style, until they stick.</p>
-        </div>
-        <div class="feature">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 2h9l5 5v15H6z"/><path d="M15 2v5h5M9 13h6M9 17h6"/></svg>
-          <h4>KIF Import &amp; Export</h4>
-          <p>Study original annotated games, or import and share your own via .kif.</p>
-        </div>
-        <div class="feature">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
-          <h4>Online Play</h4>
-          <p>Turn-based matches over Game Center — no account needed beyond that.</p>
-        </div>
-        <div class="feature">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg>
-          <h4>Light &amp; Dark Theme</h4>
-          <p>Choose Light, Dark, or follow the system — designed for both.</p>
-        </div>
-        <div class="feature">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="5" r="2"/><path d="M6 9l6 2 6-2M12 11v4M9 21l3-6 3 6"/></svg>
-          <h4>Full Accessibility</h4>
-          <p>Complete VoiceOver support across the board, hands, and controls.</p>
-        </div>
+      <div class="opening">
+        <p class="mark"><b class="brush" lang="ja">指</b><small>sasu, to play</small></p>
+        <h2 id="more-title">And plenty to play</h2>
+        <p class="lede">All of it works offline except online matches and iCloud sync.</p>
+      </div>
+      <dl class="more">
+        <div><dt>Opening Explorer</dt><dd>Walk a branching tree of openings and see where each line leads.</dd></div>
+        <div><dt>Puzzle of the Day</dt><dd>A freshly made mate puzzle for every date, and a streak to keep.</dd></div>
+        <div><dt>Endless Tactics</dt><dd>New mate puzzles for as long as you like, each checked to have one right first move.</dd></div>
+        <div><dt>Castles and endgames</dt><dd>Build the Mino and Boat castles move by move, then practice finishing a won game.</dd></div>
+        <div><dt>Online matches</dt><dd>Turn-based games over Game Center. No ShinShogi account.</dd></div>
+        <div><dt>Two players, one device</dt><dd>Pass and play, with optional clocks and byoyomi.</dd></div>
+        <div><dt>Game History</dt><dd>Your last 200 finished games, ready to replay, analyze or share as KIF.</dd></div>
+        <div><dt>iPhone and iPad together</dt><dd>Your streak, rank and reviews sync through iCloud.</dd></div>
+        <div><dt>Works with VoiceOver</dt><dd>The board and the pieces in hand are read aloud as you play.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="pro" id="pro" aria-labelledby="pro-title">
+    <div class="wrap">
+      <div class="copy">
+        <div class="opening">
+        <p class="mark"><b class="brush" lang="ja">冠</b><small>kanmuri, a crown</small></p>
+        <h2 id="pro-title">ShinShogi Pro</h2>
+        <p class="lede">Pay once and keep it. It isn’t a subscription.</p>
+      </div>
+        <ul>
+          <li>Minishogi, the fast 5×5 game</li>
+          <li>Every mate-in-3 and mate-in-5 puzzle, Endless Tactics included, and all the endgame drills</li>
+          <li>A Puzzle of the Day that gets harder through the week</li>
+          <li>The Walnut and Slate boards</li>
+        </ul>
+        <p>Everything else on this page is free, seasonal boards included.</p>
+      </div>
+      <picture><source type="image/avif" srcset="assets/pro-480.avif 480w, assets/pro-960.avif 960w" sizes="(max-width: 52rem) 92vw, 24rem"><img src="assets/pro-480.jpg" width="480" height="480" alt="A crown painted on a shogi piece, over a 5 by 5 board" loading="lazy" decoding="async"></picture>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap asked">
+      <div class="opening">
+        <p class="mark"><b class="brush" lang="ja">問</b><small>toi, a question</small></p>
+        <h2 id="faq-title">Before you download</h2>
+        <p class="lede">More answers are on the <a href="support/">support page</a>.</p>
+      </div>
+      <div class="questions">
+        <details name="faq" open><summary>I can’t read the pieces. Can I still play?</summary>
+          <p>Yes. The piece guide shows how each one moves, and you can switch the pieces to Western letters or to a single kanji each.</p></details>
+        <details name="faq"><summary>Is it really free?</summary>
+          <p>Yes. The full game, the coach, the ladder, the lessons and most of the boards are free, with no ads. ShinShogi Pro is an optional one-time purchase.</p></details>
+        <details name="faq"><summary>Do I need an account?</summary>
+          <p>No. Online matches use Apple’s Game Center, which handles your identity. ShinShogi never collects it.</p></details>
+        <details name="faq"><summary>What does it run on?</summary>
+          <p>An iPhone or iPad with iOS 18 or iPadOS 18, or later. The layout is made for both.</p></details>
       </div>
     </div>
   </section>
 
-  <!-- SOLUTIONS -->
-  <section class="solutions">
+  <section class="download" aria-labelledby="download-title">
     <div class="wrap">
-      <h2 class="section-title">Built for how people actually improve</h2>
-      <p class="section-lede">Real sticking points shogi players run into — and what ShinShogi does about each one.</p>
-      <div class="solution-row">
-        <div class="solution">
-          <p class="q">"I keep making the same mistakes."</p>
-          <p class="a">Coach Mode catches likely blunders as you play, and Game Analysis reviews finished games for what you missed — including forced mates you walked past.</p>
-          <span class="tag">Coach + Analysis</span>
-        </div>
-        <div class="solution">
-          <p class="q">"Openings feel like pure memorization."</p>
-          <p class="a">The Opening Explorer lets you walk the branches yourself and see where each choice actually leads, instead of drilling a fixed move list.</p>
-          <span class="tag">Opening Explorer</span>
-        </div>
-        <div class="solution">
-          <p class="q">"I solve a puzzle once and forget it."</p>
-          <p class="a">Missed tactics come back on a schedule — solved ones get spaced further out, missed ones resurface sooner, so the patterns actually stick.</p>
-          <span class="tag">Spaced Repetition</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq">
-    <div class="wrap">
-      <h2 class="section-title">Questions</h2>
-      <p class="section-lede">The short version — full details live on the support page.</p>
-      <div class="faq">
-        <details open>
-          <summary>Is ShinShogi free?</summary>
-          <p>Yes. The full game, computer opponents, learning tools, and tactics are free. ShinShogi Pro is an optional one-time unlock — not a subscription — for Minishogi, extra board themes, and the full tactics/drills library.</p>
-        </details>
-        <details>
-          <summary>Do I need an account?</summary>
-          <p>No. ShinShogi works fully offline with no sign-in. Online turn-based play uses Apple's Game Center, which handles your identity — ShinShogi never collects it.</p>
-        </details>
-        <details>
-          <summary>What devices does it support?</summary>
-          <p>iPhone and iPad, with layouts tuned for both, plus full VoiceOver accessibility.</p>
-        </details>
-        <details>
-          <summary>Where can I download it?</summary>
-          <p>ShinShogi is available now on the <a href="https://apps.apple.com/app/id6783212236" target="_blank" rel="noopener">App Store</a>, for iPhone and iPad.</p>
-        </details>
-      </div>
-      <p class="faq-more">More questions? Visit <a href="support/">Support &amp; Privacy</a>.</p>
-    </div>
-  </section>
-
-  <!-- DOWNLOAD -->
-  <section id="download" class="download">
-    <div class="wrap">
-      <p class="eyebrow">Available now</p>
-      <h2 class="section-title">Ready to play?</h2>
-      <p class="section-lede">ShinShogi is live on the App Store — free to play, with an optional one-time Pro unlock for Minishogi, extra board themes, and the full tactics library.</p>
-
-      <a class="btn btn-primary" href="https://apps.apple.com/app/id6783212236" target="_blank" rel="noopener">Download on the App Store</a>
-
-      <div class="appstore-badge">
-        <span>iPhone &amp; iPad · Free, with an optional Pro unlock</span>
-      </div>
+      <h2 id="download-title">Your move.</h2>
+      <p class="lede">Take a six-piece head start against Nova, who makes mistakes too.</p>
+      <a class="badge" href="https://apps.apple.com/app/id6783212236"><img src="assets/app-store-badge.svg" width="162" height="54" alt="Download on the App Store"></a>
     </div>
   </section>
 
 </main>
 
-<footer class="site">
+<footer class="foot">
   <div class="wrap">
-    <span>将棋 · Master the game of generals</span>
-    <div class="footer-links">
+    <nav aria-label="Footer">
       <a href="support/">Support</a>
       <a href="support/#privacy">Privacy</a>
       <a href="mailto:jquiogue.apps.support@gmail.com">Contact</a>
-    </div>
+    </nav>
+    <p>Pieces and boards made from artwork by AlisAlia. Brush lettering in
+      <a href="assets/fonts/YujiBoku-OFL.txt">Yuji Boku</a> by Kinuta Font Factory.</p>
+    <p class="fine">© 2026 ShinShogi. Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc.
+      App Store is a service mark of Apple Inc.</p>
   </div>
 </footer>
-
-<script src="script.js"></script>
+<script src="script.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!-- The picture shown when someone shares a link to the site. Run tools/share-image.sh to redraw it. -->
+<html lang="en">
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Share image</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+  body { width: 1200px; height: 630px; overflow: hidden; position: relative; background: var(--deep); color: var(--on-deep); }
+  .title { position: absolute; left: 64px; top: 56px; font-size: 148px; writing-mode: vertical-rl; padding-bottom: 0; }
+  .title i { display: none; }
+  .words { position: absolute; left: 262px; top: 62px; }
+  h1 { font-size: 60px; }
+  p.line { font-size: 31px; line-height: 1.35; margin-top: 14px; color: var(--on-deep-soft); }
+  .seal { position: absolute; left: 264px; bottom: 74px; width: 74px; height: 74px; display: grid; place-items: center;
+    font-size: 48px; line-height: 1; color: #fff; background: var(--fill); border-radius: 14px; rotate: 3deg; }
+  .slab { position: absolute; right: 22px; top: 40px; width: 590px; }
+</style>
+<p class="title brush" lang="ja">新将棋</p>
+<div class="words">
+  <h1>ShinShogi</h1>
+  <p class="line">Learn and play<br>Japanese chess</p>
+</div>
+<b class="seal brush" lang="ja">王</b>
+<div class="slab"><picture><img src="../assets/boards/classic-1280.avif" alt=""></picture></div>
+</html>
