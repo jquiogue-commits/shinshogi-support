@@ -36,7 +36,7 @@
   :root {
     color-scheme: light dark;
     --on-deep: #f7ebd2;   --on-deep-soft: #cdbda3;   --glow: #ff8575;
-    --deep: #261b14;      --wood: #dbb06b;           --edge: #8c6133;      --fill: #b8382f;
+    --deep: #261b14;      --wood: #dbb06b;           --edge: #8c6133; --mark: #4a2f14;      --fill: #b8382f;
     --paper: light-dark(#f7efdf, #1b140f);
     --card:  light-dark(#fffaf0, #281e17);
     --ink:   light-dark(#2b1f16, #f3e8d3);
@@ -46,7 +46,7 @@
   }
   :root:has(#board-night:checked) {
     --on-deep: #f0e2c6;   --on-deep-soft: #c4b496;   --glow: #e3c48f;
-    --deep: #14100d;      --wood: #6b5442;           --edge: #35281f;      --fill: #a92d26;
+    --deep: #14100d;      --wood: #6b5442;           --edge: #35281f; --mark: #f0dab0;      --fill: #a92d26;
     --paper: light-dark(#ece5d9, #120e0b);
     --card:  light-dark(#f8f4ec, #1f1813);
     --ink:   light-dark(#231a13, #efe3cd);
@@ -55,7 +55,7 @@
   }
   :root:has(#board-sakura:checked) {
     --on-deep: #fdeaee;   --on-deep-soft: #dcb6c1;   --glow: #ff9db4;
-    --deep: #3a1427;      --wood: #e3a9b5;           --edge: #8a4459;      --fill: #b81644;
+    --deep: #3a1427;      --wood: #e3a9b5;           --edge: #8a4459; --mark: #5a1f40;      --fill: #b81644;
     --paper: light-dark(#fdf1f3, #211019);
     --card:  light-dark(#fffafb, #321a26);
     --ink:   light-dark(#3a1026, #fae4ea);
@@ -64,7 +64,7 @@
   }
   :root:has(#board-bamboo:checked) {
     --on-deep: #eef4dc;   --on-deep-soft: #b9c8a0;   --glow: #ffa07a;
-    --deep: #18291a;      --wood: #a8bd7c;           --edge: #4c6632;      --fill: #ac3710;
+    --deep: #18291a;      --wood: #a8bd7c;           --edge: #4c6632; --mark: #1f3a1b;      --fill: #ac3710;
     --paper: light-dark(#f1f5e3, #0f1810);
     --card:  light-dark(#fbfdf3, #1b281b);
     --ink:   light-dark(#12301a, #e6efd3);
@@ -73,7 +73,7 @@
   }
   :root:has(#board-momiji:checked) {
     --on-deep: #fde8cb;   --on-deep-soft: #dcb594;   --glow: #ff9466;
-    --deep: #361509;      --wood: #bf7446;           --edge: #5e2a12;      --fill: #ae2213;
+    --deep: #361509;      --wood: #bf7446;           --edge: #5e2a12; --mark: #2c1007;      --fill: #ae2213;
     --paper: light-dark(#fcefdc, #1f0e07);
     --card:  light-dark(#fffaf0, #311a0f);
     --ink:   light-dark(#2c1007, #fbe4c8);
@@ -82,7 +82,7 @@
   }
   :root:has(#board-yuki:checked) {
     --on-deep: #ebf2fa;   --on-deep-soft: #aebfd4;   --glow: #ff9aae;
-    --deep: #14233c;      --wood: #b4c8dc;           --edge: #4a6683;      --fill: #b5183a;
+    --deep: #14233c;      --wood: #b4c8dc;           --edge: #4a6683; --mark: #1b3354;      --fill: #b5183a;
     --paper: light-dark(#eff4f9, #0e1624);
     --card:  light-dark(#fbfdff, #192539);
     --ink:   light-dark(#14264a, #e3ecf7);
@@ -214,15 +214,22 @@
   .badge { display: inline-block; border-radius: .55rem; & img { height: 3.375rem; width: auto; } }
 
   .slab {
-    display: grid; aspect-ratio: 1; background: var(--wood); border-radius: .3rem;
+    --rim: minmax(0, 1fr) minmax(0, 19fr) minmax(0, 1fr);
+    display: grid; grid-template: var(--rim) / var(--rim); container-type: inline-size;
+    aspect-ratio: 1; background: var(--wood); border-radius: .3rem;
     transform: perspective(90rem) rotateX(13deg); transform-origin: 50% 100%;
     box-shadow: 0 .9rem 0 var(--edge), 0 1rem 0 #0003, 0 3.5rem 4rem -.5rem #0009;
-    & picture { grid-area: 1 / 1; display: none; }
-    & img { width: 100%; border-radius: inherit; }
+    & picture { grid-area: 2 / 2; display: none; }
+    & img { width: 100%; }
+    /* The board's numbers: files 9 to 1 along the top, ranks 一 to 九 down the side, as in the app. */
+    & ol { display: grid; font-size: clamp(.6875rem, 2.7cqi, 1rem); line-height: 1; font-weight: 650; color: var(--mark); }
+    & li { display: grid; place-items: center; }
+    & .files { grid-area: 1 / 2; grid-auto-flow: column; grid-auto-columns: 1fr; }
+    & .ranks { grid-area: 2 / 1; grid-auto-rows: 1fr; }
   }
   /* A hidden picture isn't downloaded, so only the chosen board is. */
-  .slab picture:first-child { display: block; }
-  :root:has(.boards input:not(#board-classic):checked) .slab picture:first-child { display: none; }
+  .slab .classic { display: block; }
+  :root:has(.boards input:not(#board-classic):checked) .slab .classic { display: none; }
   :root:has(#board-night:checked) .slab .night,
   :root:has(#board-sakura:checked) .slab .sakura,
   :root:has(#board-bamboo:checked) .slab .bamboo,
