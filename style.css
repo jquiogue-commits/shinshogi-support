@@ -105,6 +105,10 @@ nav.main-nav a.nav-link:hover { opacity: 1; }
   display: grid; grid-template-columns: 1.05fr .95fr; gap: 48px; align-items: center;
   position: relative;
 }
+/* The plain accent and ink are too dark to read on the dark sections. */
+.hero .eyebrow, .download .eyebrow { color: var(--accent-soft); }
+.hero .btn-ghost { color: var(--cream); border-color: rgba(243,234,210,.4); }
+.hero .btn-ghost:hover { border-color: var(--cream); }
 .hero h1 { font-size: clamp(2.3rem, 4.6vw, 3.4rem); }
 .hero h1 .accent { color: var(--accent-soft); }
 .hero p.lede { font-size: 1.15rem; color: rgba(243,234,210,.82); max-width: 480px; margin: 18px 0 30px; }
@@ -225,7 +229,6 @@ nav.main-nav a.nav-link:hover { opacity: 1; }
   padding: 12px 22px; border-radius: 14px; border: 1px solid rgba(243,234,210,.2);
   color: rgba(243,234,210,.55); font-size: .82rem;
 }
-.appstore-badge svg { width: 26px; height: 26px; }
 
 /* ---------- Footer ---------- */
 footer.site {
